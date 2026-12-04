@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paulina Cunha | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navegação -->
+  <header class="topo">
+    <div class="container nav-conteudo">
+      <a href="#" class="logo">Paulina Cunha</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Principal / Apresentação -->
+    <section id="sobre" class="secao apresentacao">
+      <div class="container apresentacao-grid">
+        <div class="apresentacao-texto">
+          <p class="subtitulo">Olá, eu sou</p>
+          <h1>Paulina Cunha</h1>
+          <p class="descricao">
+             Sou Formada em Tecnologia em Redes de Computadores pelo IFRJ, <br> atualmente curso Tecnologia em Jogos Digitais também pelo Instituto Federal do Rio de Janeiro.
+
+          </p>
+          <a href="#projetos" class="botao">Ver Projetos</a>
+        </div>
+
+        <div class="apresentacao-foto">
+          <img src="img/fotoperfil.jpeg" alt="Foto de Seu Nome">
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Projetos (Preenchida via JS) -->
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2 class="titulo-secao">Projetos</h2>
+        <div id="lista-projetos" class="grade-projetos"></div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="secao contato">
+      <div class="container">
+        <h2 class="titulo-secao">Contato</h2>
+        <p>Quer conversar sobre algum projeto ou oportunidade?</p>
+        <div class="links-contato">
+          <a href="mailto:paulina.cunhalina@gmail.com" class="botao">Enviar E-mail</a>
+          <a href="https://github.com/paulinacunha" target="_blank" class="botao botao-secundario">GitHub</a>
+          <a href="https://www.linkedin.com/in/paulina-cunha/" target="_blank" class="botao botao-secundario">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; <span id="ano-atual"></span> Paulina Cunha. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Carrega primeiro os dados, depois a lógica -->
+  <script src="projetos.js"></script>
+  <script src="app.js"></script>
+  
+</body>
+</html>
